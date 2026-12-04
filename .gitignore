@@ -1,0 +1,11 @@
+# Blender backups & temp files
+*.blend1
+*.blend2
+*.blend@
+*.autosave.blend
+/render_output/
+*.png~
+
+# OS & editor files
+.DS_Store
+Thumbs.db
